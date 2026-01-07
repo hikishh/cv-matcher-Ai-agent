@@ -1,0 +1,22 @@
+BEN LEE
+Data Engineer
+
+SUMMARY
+Data engineer focused on Python-based ETL and analytics. Experience with cloud data warehouses and streaming.
+
+SKILLS
+Python, ETL, SQL, Kafka, Docker, Airflow, GCP (BigQuery, Dataflow, GCS), AWS (S3), MySQL, Redis
+
+EXPERIENCE
+Analytics Pipelines (2023–Present)
+- Built Python ETL pipelines orchestrated with Airflow.
+- Implemented Kafka-based ingestion for clickstream; stored in BigQuery.
+- Containerized jobs with Docker; scheduled batch and streaming workflows.
+- Managed datasets in MySQL and cached hot lookups in Redis.
+- Deployed data processing on GCP (Dataflow) and used AWS S3 for cross-cloud exchange.
+
+Customer Insights (2020–2023)
+- Python data tooling and SQL models for reporting.
+
+EDUCATION
+B.Eng. in Information Technology

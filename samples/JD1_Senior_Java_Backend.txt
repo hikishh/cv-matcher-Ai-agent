@@ -1,0 +1,4 @@
+We are hiring a Senior Java Backend Engineer to build scalable microservices for our payments platform.
+Responsibilities include designing REST APIs, integrating with PostgreSQL, and deploying services to AWS.
+You will work with Spring Boot, Docker, and Kubernetes for container orchestration and service discovery.
+Experience with event streaming (Kafka), caching (Redis), and GraphQL is a plus.

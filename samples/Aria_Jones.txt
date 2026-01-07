@@ -1,0 +1,23 @@
+ARIA JONES
+Senior Backend Engineer
+
+SUMMARY
+Senior Java engineer specializing in microservices, event-driven architectures, and cloud deployments.
+
+SKILLS
+Java, Spring Boot, REST, Microservices, AWS (EC2, ECS, S3), PostgreSQL, Docker, Kubernetes, Redis, Kafka, GraphQL, CI/CD
+
+EXPERIENCE
+Payments Platform (2022–Present)
+- Built Spring Boot microservices for transaction authorization and settlement.
+- Designed REST APIs; stored data in PostgreSQL with migration tooling.
+- Deployed containers via Docker and Kubernetes; automated with GitHub Actions.
+- Migrated services to AWS (EC2, ECS, S3, CloudWatch).
+- Implemented Kafka consumers for event-driven notifications; used Redis for caching.
+
+Marketplace (2019–2022)
+- Java/Spring Boot services handling order routing and invoicing.
+- Introduced GraphQL gateway for consolidated queries.
+
+EDUCATION
+B.S. in Computer Science

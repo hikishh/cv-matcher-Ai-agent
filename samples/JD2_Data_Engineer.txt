@@ -1,0 +1,4 @@
+We are looking for a Data Engineer to build batch and streaming pipelines in Python on AWS.
+Responsibilities include developing ETL jobs, managing data in PostgreSQL/MySQL, and operating Kafka for streaming.
+Experience with Docker-based deployments and caching with Redis is beneficial.
+Exposure to GCP or Airflow is a plus.

@@ -1,0 +1,13 @@
+streamlit>=1.37.0
+pandas>=2.2.2
+numpy>=1.26.4
+scikit-learn>=1.4.2
+sentence-transformers>=2.7.0
+pypdf>=4.2.0
+docx2txt>=0.8
+striprtf>=0.0.26
+tqdm>=4.66.4
+python-dotenv>=1.0.1
+openai>=1.40.0
+requests>=2.32.3
+rapidfuzz>=3.9.3
